@@ -1,1 +1,347 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Repository | Home</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Roboto:wght@300;400;500&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
 
+        body {
+            font-family: 'Roboto', sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background-color: #f8f9fa;
+            padding-bottom: 40px;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        header {
+            background: linear-gradient(135deg, #6a11cb 0%, #2575fc 100%);
+            color: white;
+            padding: 2rem 0;
+            text-align: center;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+        }
+
+        .logo {
+            font-family: 'Poppins', sans-serif;
+            font-size: 2.5rem;
+            font-weight: 700;
+            margin-bottom: 0.5rem;
+        }
+
+        .tagline {
+            font-size: 1.2rem;
+            font-weight: 300;
+            opacity: 0.9;
+            max-width: 600px;
+            margin: 0 auto;
+        }
+
+        .content-section {
+            background: white;
+            border-radius: 10px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+            padding: 2.5rem;
+            margin-top: 2rem;
+        }
+
+        h1, h2, h3 {
+            font-family: 'Poppins', sans-serif;
+            color: #2c3e50;
+            margin-bottom: 1rem;
+        }
+
+        h1 {
+            font-size: 2.5rem;
+            color: white;
+        }
+
+        h2 {
+            font-size: 2rem;
+            border-bottom: 3px solid #3498db;
+            padding-bottom: 0.5rem;
+            margin-bottom: 1.5rem;
+        }
+
+        h3 {
+            font-size: 1.5rem;
+            color: #3498db;
+            margin-top: 1.5rem;
+        }
+
+        p {
+            margin-bottom: 1.2rem;
+            font-size: 1.1rem;
+        }
+
+        .highlight {
+            background-color: #f1f8ff;
+            border-left: 4px solid #3498db;
+            padding: 1.2rem;
+            margin: 1.5rem 0;
+            border-radius: 0 5px 5px 0;
+        }
+
+        .code-block {
+            background-color: #282c34;
+            color: #abb2bf;
+            padding: 1.5rem;
+            border-radius: 8px;
+            font-family: 'Courier New', monospace;
+            overflow-x: auto;
+            margin: 1.5rem 0;
+            font-size: 0.95rem;
+        }
+
+        .features {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 1.5rem;
+            margin-top: 2rem;
+        }
+
+        .feature-card {
+            background: white;
+            border-radius: 8px;
+            padding: 1.5rem;
+            box-shadow: 0 3px 10px rgba(0, 0, 0, 0.08);
+            border-top: 4px solid #3498db;
+            transition: transform 0.3s ease;
+        }
+
+        .feature-card:hover {
+            transform: translateY(-5px);
+        }
+
+        .feature-icon {
+            font-size: 2rem;
+            color: #3498db;
+            margin-bottom: 1rem;
+        }
+
+        .btn {
+            display: inline-block;
+            background: #3498db;
+            color: white;
+            padding: 0.8rem 1.5rem;
+            border-radius: 5px;
+            text-decoration: none;
+            font-weight: 500;
+            transition: all 0.3s ease;
+            border: none;
+            cursor: pointer;
+            font-family: 'Poppins', sans-serif;
+            margin-top: 0.5rem;
+        }
+
+        .btn:hover {
+            background: #2980b9;
+            transform: translateY(-2px);
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+        }
+
+        .btn-secondary {
+            background: #6c757d;
+        }
+
+        .btn-secondary:hover {
+            background: #5a6268;
+        }
+
+        footer {
+            text-align: center;
+            margin-top: 3rem;
+            padding-top: 2rem;
+            border-top: 1px solid #eaeaea;
+            color: #7f8c8d;
+            font-size: 0.9rem;
+        }
+
+        .instructions {
+            background-color: #f9f9f9;
+            padding: 1.5rem;
+            border-radius: 8px;
+            margin: 1.5rem 0;
+        }
+
+        .instructions ol {
+            margin-left: 1.5rem;
+        }
+
+        .instructions li {
+            margin-bottom: 0.8rem;
+        }
+
+        @media (max-width: 768px) {
+            .container {
+                padding: 0 15px;
+            }
+            
+            .content-section {
+                padding: 1.5rem;
+            }
+            
+            .logo {
+                font-size: 2rem;
+            }
+            
+            h1 {
+                font-size: 2rem;
+            }
+            
+            h2 {
+                font-size: 1.7rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1 class="logo">My Repository</h1>
+            <p class="tagline">A clean, responsive HTML template for your project's index page</p>
+        </div>
+    </header>
+
+    <main class="container">
+        <section class="content-section">
+            <h2>Welcome to the Project</h2>
+            <p>This is a professional HTML template for your repository's index page. You can customize it to showcase your project, provide documentation, or explain how to use your code.</p>
+            
+            <div class="highlight">
+                <p><strong>Tip:</strong> Copy this entire HTML code and paste it into a file named <code>index.html</code> in your repository root directory.</p>
+            </div>
+            
+            <h3>Getting Started</h3>
+            <div class="instructions">
+                <ol>
+                    <li>Copy the entire HTML code from this page</li>
+                    <li>Create a new file named <code>index.html</code> in your repository</li>
+                    <li>Paste the copied code into the file</li>
+                    <li>Customize the content to match your project</li>
+                    <li>Commit and push the changes to your repository</li>
+                </ol>
+            </div>
+            
+            <a href="#features" class="btn">Explore Features</a>
+            <a href="#customize" class="btn btn-secondary">Customize Template</a>
+        </section>
+        
+        <section class="content-section" id="features">
+            <h2>Key Features</h2>
+            <div class="features">
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-mobile-alt"></i>
+                    </div>
+                    <h3>Responsive Design</h3>
+                    <p>Works perfectly on all devices - mobile, tablet, and desktop.</p>
+                </div>
+                
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-bolt"></i>
+                    </div>
+                    <h3>Fast Loading</h3>
+                    <p>Optimized for performance with minimal external dependencies.</p>
+                </div>
+                
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-paint-brush"></i>
+                    </div>
+                    <h3>Easy Customization</h3>
+                    <p>Change colors, fonts, and content with simple CSS edits.</p>
+                </div>
+            </div>
+        </section>
+        
+        <section class="content-section" id="customize">
+            <h2>How to Customize</h2>
+            <p>You can easily customize this template by modifying the following sections:</p>
+            
+            <h3>1. Change Colors</h3>
+            <p>Update the CSS variables in the style section to match your brand colors.</p>
+            
+            <h3>2. Update Content</h3>
+            <p>Replace the placeholder text with information about your specific project.</p>
+            
+            <h3>3. Add Your Code Examples</h3>
+            <p>Use the code block below as a template to showcase your own code:</p>
+            
+            <div class="code-block">
+                <pre><code>// Your code example here
+function helloWorld() {
+    console.log("Hello from my repository!");
+    return "Success!";
+}
+
+// Call the function
+helloWorld();</code></pre>
+            </div>
+            
+            <h3>4. Add Project Structure</h3>
+            <p>You can list your project structure or important files:</p>
+            
+            <div class="code-block">
+                <pre><code>project-root/
+├── index.html
+├── styles.css
+├── script.js
+├── README.md
+└── assets/
+    ├── images/
+    └── icons/</code></pre>
+            </div>
+            
+            <a href="#" class="btn"><i class="fas fa-download"></i> Download Complete Code</a>
+        </section>
+    </main>
+
+    <footer class="container">
+        <p>Created with ❤️ for your repository | © <span id="currentYear"></span> | Template ready to use</p>
+        <p style="margin-top: 10px;">
+            <a href="#" style="color: #3498db; text-decoration: none; margin: 0 10px;"><i class="fab fa-github"></i> GitHub</a> | 
+            <a href="#" style="color: #3498db; text-decoration: none; margin: 0 10px;">Documentation</a> | 
+            <a href="#" style="color: #3498db; text-decoration: none; margin: 0 10px;">Issues</a>
+        </p>
+    </footer>
+
+    <script>
+        // Set current year in footer
+        document.getElementById('currentYear').textContent = new Date().getFullYear();
+        
+        // Simple smooth scrolling for anchor links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function(e) {
+                e.preventDefault();
+                
+                const targetId = this.getAttribute('href');
+                if(targetId === '#') return;
+                
+                const targetElement = document.querySelector(targetId);
+                if(targetElement) {
+                    window.scrollTo({
+                        top: targetElement.offsetTop - 20,
+                        behavior: 'smooth'
+                    });
+                }
+            });
+        });
+    </script>
+</body>
+</html>
